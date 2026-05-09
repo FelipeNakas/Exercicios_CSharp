@@ -1,0 +1,9 @@
+[
+  {
+    "Id": 1,
+    "Titulo": "1984",
+    "Autor": "George Orwell",
+    "AnoPublicacao": 1949,
+    "Disponivel": true
+  }
+]

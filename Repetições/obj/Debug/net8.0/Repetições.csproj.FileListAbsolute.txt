@@ -1,0 +1,15 @@
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\Repetições.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\Repetições.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\Repetições.AssemblyInfo.cs
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\Repetições.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\Repetições.sourcelink.json
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\bin\Debug\net8.0\Repetições.exe
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\bin\Debug\net8.0\Repetições.deps.json
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\bin\Debug\net8.0\Repetições.runtimeconfig.json
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\bin\Debug\net8.0\Repetições.dll
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\bin\Debug\net8.0\Repetições.pdb
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\Repetições.dll
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\refint\Repetições.dll
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\Repetições.pdb
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\Repetições.genruntimeconfig.cache
+C:\Users\fic\Desktop\ExercíciosCSharp\Repetições\obj\Debug\net8.0\ref\Repetições.dll

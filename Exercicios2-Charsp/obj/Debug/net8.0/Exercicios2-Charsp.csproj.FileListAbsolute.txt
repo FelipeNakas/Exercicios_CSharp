@@ -1,0 +1,15 @@
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\Exercicios2-Charsp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\Exercicios2-Charsp.AssemblyInfoInputs.cache
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\Exercicios2-Charsp.AssemblyInfo.cs
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\Exercicios2-Charsp.csproj.CoreCompileInputs.cache
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\Exercicios2-Charsp.sourcelink.json
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\bin\Debug\net8.0\Exercicios2-Charsp.exe
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\bin\Debug\net8.0\Exercicios2-Charsp.deps.json
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\bin\Debug\net8.0\Exercicios2-Charsp.runtimeconfig.json
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\bin\Debug\net8.0\Exercicios2-Charsp.dll
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\bin\Debug\net8.0\Exercicios2-Charsp.pdb
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\Exercicios2-Charsp.dll
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\refint\Exercicios2-Charsp.dll
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\Exercicios2-Charsp.pdb
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\Exercicios2-Charsp.genruntimeconfig.cache
+C:\Users\fic\Desktop\ExercíciosCSharp\Exercicios2-Charsp\obj\Debug\net8.0\ref\Exercicios2-Charsp.dll
